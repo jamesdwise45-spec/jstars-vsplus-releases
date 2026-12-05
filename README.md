@@ -20,7 +20,8 @@ The emulator in these builds is based on [shadPS4](https://github.com/shadps4-em
 licensed under the GNU General Public License, version 2 or later (GPL-2.0-or-later). The full licence text is in
 `LICENSE.txt` inside each zip.
 
-The complete corresponding source code for any build published here is available on request: ask in the tester
-Discord. See [SOURCE-OFFER.md](SOURCE-OFFER.md) for the written offer. Releases may also carry a source archive.
+The complete corresponding source code for any build published here is available on request, for at least three
+years, to anyone who has that build: ask in the tester
+Discord. See [SOURCE-OFFER.md](SOURCE-OFFER.md) for the written offer.
 
 This repository holds release files only; it contains no source code and no game files.
