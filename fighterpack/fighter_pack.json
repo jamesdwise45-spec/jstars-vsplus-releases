@@ -1,0 +1,125 @@
+{
+ "schema": 1,
+ "kind": "jstars-fighterpack",
+ "pack_version": "2026.12.12-1",
+ "unit": 21,
+ "template": 15,
+ "salt": "jstars-fp1",
+ "game": {
+  "title_id": "CUSA01593",
+  "app_ver": "01.02"
+ },
+ "kits": [
+  {
+   "kit": "baseplus",
+   "editions": [
+    "baseplus"
+   ],
+   "runtime_manifest": "{\n \"id\": \"021\",\n \"template\": \"015\",\n \"kit\": \"baseplus\",\n \"cpk\": [\n  {\n   \"cpk\": \"partition_op_battle_ps4.cpk\"\n  },\n  {\n   \"cpk\": \"partition_op_character_ps4.cpk\"\n  },\n  {\n   \"cpk\": \"partition_op_game_ps4.cpk\"\n  },\n  {\n   \"cpk\": \"partition_op_patch_ps4.cpk\"\n  },\n  {\n   \"cpk\": \"partition_op_progress_ps4.cpk\"\n  },\n  {\n   \"cpk\": \"partition_op_sound_ps4.cpk\"\n  }\n ]\n}\n",
+   "cpks": [
+    {
+     "name": "partition_op_battle_ps4.cpk",
+     "source": {
+      "size": 91639280,
+      "salted_sha256": "07632e50ad0d0c45ed1ddc50e2566a3b8e319dbb1aebe88f5551f544fe485f2a"
+     },
+     "out": {
+      "size": 103174144,
+      "sha256": "f831294c881328aff8da7f460bfea995c3485d3037925e5252f85282db261708"
+     },
+     "part": {
+      "path": "2026.12.12-1/baseplus-battle.jfd",
+      "size": 2612686,
+      "sha256": "e2853e9ae72a7fa232cd04b2c15ffaa0d9e434ec78ba91d6a4d8bd303905688c",
+      "gdrive_id": "1AYeU0j9RkJrC9I8t51eKl5cGaGqb2tWM"
+     }
+    },
+    {
+     "name": "partition_op_character_ps4.cpk",
+     "source": {
+      "size": 754857424,
+      "salted_sha256": "36aca0b25e163af0b38859f08060cf92e78e7b178617f5042626068e42592767"
+     },
+     "out": {
+      "size": 806647808,
+      "sha256": "0e0ea5a79de6816e3e2694f2a278d10b792ed19a1dcbaa6009c84d2211474013"
+     },
+     "part": {
+      "path": "2026.12.12-1/baseplus-character.jfd",
+      "size": 11552450,
+      "sha256": "9bd348d7c0a36814ad671e8bee66d8a69122ba9e27df6adedfcbbed7ab479f9c",
+      "gdrive_id": "1ilJMtFT7M1-qzORqYr8sMqyTkYcSF_zm"
+     }
+    },
+    {
+     "name": "partition_op_game_ps4.cpk",
+     "source": {
+      "size": 27841000,
+      "salted_sha256": "1187d242003966564b11f271d33221d96426e14a31e6dc898d6ca73f7f5bb17b"
+     },
+     "out": {
+      "size": 28762600,
+      "sha256": "afea231a714c8eeb6f923b350ae353e35dca9048d58ef5bc02c64a0ebf8fa7ff"
+     },
+     "part": {
+      "path": "2026.12.12-1/baseplus-game.jfd",
+      "size": 227457,
+      "sha256": "f8ad9b12f637d465644dec2d474112a36d4cf7314abd0d6f14f88049592ccf1b",
+      "gdrive_id": "14XB6XI2TEZEme8wuBzencZisiCh0ueZu"
+     }
+    },
+    {
+     "name": "partition_op_patch_ps4.cpk",
+     "source": {
+      "size": 98366824,
+      "salted_sha256": "be1f805377783743e6f7088c4a24914988d808a6e66ca5a0ab1d8bc7200d8ed8"
+     },
+     "out": {
+      "size": 100073216,
+      "sha256": "862137b2999ec2ed8b133d30c029681bfb905fe7bc75cfac811330c922ea2e85"
+     },
+     "part": {
+      "path": "2026.12.12-1/baseplus-patch.jfd",
+      "size": 332941,
+      "sha256": "b5b9f5bc44eec61d18532040bb348d43f218f745bcf0eb6298567508a92ba979",
+      "gdrive_id": "1sl-dIVkZ1ktBSg7WXW_b521JMvxvvcih"
+     }
+    },
+    {
+     "name": "partition_op_progress_ps4.cpk",
+     "source": {
+      "size": 745544008,
+      "salted_sha256": "b505f4c53e5af971b4371bb54bed4ed3095790c14e63e8cfcb8d2666fcbb256b"
+     },
+     "out": {
+      "size": 760590152,
+      "sha256": "150c83f6b5b36bd3747ad0c782b9fa308f0cffa61fc167b730c9bb51243b9bc5"
+     },
+     "part": {
+      "path": "2026.12.12-1/baseplus-progress.jfd",
+      "size": 8799034,
+      "sha256": "061f322555528d66506951afb4f869c440584471b097ab45a79aa17afc7f7e51",
+      "gdrive_id": "1R2HO0J6OsXBeOOOQiAJv79uLHi8c2GDa"
+     }
+    },
+    {
+     "name": "partition_op_sound_ps4.cpk",
+     "source": {
+      "size": 399969288,
+      "salted_sha256": "57490a03ce12a1376e594c39240d5a0e1a3a294be0de2db3a8c6e4ded712b98b"
+     },
+     "out": {
+      "size": 415000576,
+      "sha256": "fb66fa3ade99fac32d9e9e969e7e52b88f3194d773966a9baa4529e506167ae0"
+     },
+     "part": {
+      "path": "2026.12.12-1/baseplus-sound.jfd",
+      "size": 3510217,
+      "sha256": "3fbbad1d4f1f35ff4d92791cd65d0ba9de83ce01d374fa92f24f2c1c7b01afea",
+      "gdrive_id": "1h9Y4CqtpN_u72b-DXhtd7JbmuYkIr54F"
+     }
+    }
+   ]
+  }
+ ]
+}
