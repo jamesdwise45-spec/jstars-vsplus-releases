@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "kind": "jstars-fighterpack",
- "pack_version": "2026.12.12-1",
+ "pack_version": "2026.12.13-3",
  "unit": 21,
  "template": 15,
  "salt": "jstars-fp1",
@@ -28,7 +28,7 @@
       "sha256": "f831294c881328aff8da7f460bfea995c3485d3037925e5252f85282db261708"
      },
      "part": {
-      "path": "2026.12.12-1/baseplus-battle.jfd",
+      "path": "2026.12.13-3/baseplus-battle.jfd",
       "size": 2612686,
       "sha256": "e2853e9ae72a7fa232cd04b2c15ffaa0d9e434ec78ba91d6a4d8bd303905688c",
       "gdrive_id": "1AYeU0j9RkJrC9I8t51eKl5cGaGqb2tWM"
@@ -41,14 +41,14 @@
       "salted_sha256": "36aca0b25e163af0b38859f08060cf92e78e7b178617f5042626068e42592767"
      },
      "out": {
-      "size": 806647808,
-      "sha256": "0e0ea5a79de6816e3e2694f2a278d10b792ed19a1dcbaa6009c84d2211474013"
+      "size": 813070336,
+      "sha256": "1fcebcceae76d651dc298222e4016a2cd836e82f0e61074986f5fb134d83278c"
      },
      "part": {
-      "path": "2026.12.12-1/baseplus-character.jfd",
-      "size": 11552450,
-      "sha256": "9bd348d7c0a36814ad671e8bee66d8a69122ba9e27df6adedfcbbed7ab479f9c",
-      "gdrive_id": "1ilJMtFT7M1-qzORqYr8sMqyTkYcSF_zm"
+      "path": "2026.12.13-3/baseplus-character.jfd",
+      "size": 12042897,
+      "sha256": "7813a9a6f07a3a1dababc33e3b647196ee905a52abd2f1bbec82e00d33205293",
+      "gdrive_id": "1zCf-0qAZJBy4pD3q9RQ2iK3uep5wLx72"
      }
     },
     {
@@ -62,7 +62,7 @@
       "sha256": "afea231a714c8eeb6f923b350ae353e35dca9048d58ef5bc02c64a0ebf8fa7ff"
      },
      "part": {
-      "path": "2026.12.12-1/baseplus-game.jfd",
+      "path": "2026.12.13-3/baseplus-game.jfd",
       "size": 227457,
       "sha256": "f8ad9b12f637d465644dec2d474112a36d4cf7314abd0d6f14f88049592ccf1b",
       "gdrive_id": "14XB6XI2TEZEme8wuBzencZisiCh0ueZu"
@@ -79,7 +79,7 @@
       "sha256": "862137b2999ec2ed8b133d30c029681bfb905fe7bc75cfac811330c922ea2e85"
      },
      "part": {
-      "path": "2026.12.12-1/baseplus-patch.jfd",
+      "path": "2026.12.13-3/baseplus-patch.jfd",
       "size": 332941,
       "sha256": "b5b9f5bc44eec61d18532040bb348d43f218f745bcf0eb6298567508a92ba979",
       "gdrive_id": "1sl-dIVkZ1ktBSg7WXW_b521JMvxvvcih"
@@ -96,7 +96,7 @@
       "sha256": "150c83f6b5b36bd3747ad0c782b9fa308f0cffa61fc167b730c9bb51243b9bc5"
      },
      "part": {
-      "path": "2026.12.12-1/baseplus-progress.jfd",
+      "path": "2026.12.13-3/baseplus-progress.jfd",
       "size": 8799034,
       "sha256": "061f322555528d66506951afb4f869c440584471b097ab45a79aa17afc7f7e51",
       "gdrive_id": "1R2HO0J6OsXBeOOOQiAJv79uLHi8c2GDa"
@@ -113,7 +113,7 @@
       "sha256": "fb66fa3ade99fac32d9e9e969e7e52b88f3194d773966a9baa4529e506167ae0"
      },
      "part": {
-      "path": "2026.12.12-1/baseplus-sound.jfd",
+      "path": "2026.12.13-3/baseplus-sound.jfd",
       "size": 3510217,
       "sha256": "3fbbad1d4f1f35ff4d92791cd65d0ba9de83ce01d374fa92f24f2c1c7b01afea",
       "gdrive_id": "1h9Y4CqtpN_u72b-DXhtd7JbmuYkIr54F"
